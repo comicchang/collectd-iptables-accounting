@@ -30,7 +30,7 @@ LoadPlugin python
   Import "accounting"
 
   <Module accounting>
-    CHAIN_NAMES "TRAFFIC_ACCT_OUT" "TRAFFIC_ACCT_IN"
+    CHAIN_NAMES "ACCOUNTING_DOWNLOAD_CHAIN" "ACCOUNTING_UPLOAD_CHAIN"
   </Module>
 </Plugin>
 ```
